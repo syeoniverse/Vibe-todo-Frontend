@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 
-// Backend index.js exposes the router at /todos. Default to relative path so
-// Vite dev proxy or same-origin serving works without CORS issues.
+// Backend index.js exposes the router at /todos.
+// Use env override for deployed API; fallback to relative path for local dev/proxy.
 const API_BASE = import.meta.env.VITE_API_BASE || '/todos'
 
 const STATUS_OPTIONS = ['pending', 'in-progress', 'done']
